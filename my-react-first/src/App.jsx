@@ -1,9 +1,10 @@
-import Counter from './Counter.jsx';
+import Counter from "./Counter.jsx";
 
-function App() {
+function App(){
 
-     return<Counter/>
-
+     return(
+          <Counter/>
+     )
 }
 
-export default App;
+export default App
