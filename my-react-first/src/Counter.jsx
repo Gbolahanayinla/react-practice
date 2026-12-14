@@ -17,12 +17,16 @@ function Counter(){
   }
 
   return(
-    <div className="count-container">
+    <>
+      <div className="count-container">
       <p className="count-display">{count}</p>
       <button className="counter-button1" onClick={decrement}>Decrement</button>
       <button className="counter-button2" onClick={reset}>Reset</button>
       <button className="counter-button3" onClick={increment}>Increment</button>
     </div>
+    <p>&copy; {Date().getFullYear()}</p>
+    </>
+    
   );
   
   
