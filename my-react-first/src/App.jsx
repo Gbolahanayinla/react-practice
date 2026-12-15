@@ -1,9 +1,9 @@
-import ColorPicker from "./ColorPicker.jsx";
+import CounterProgram from "./CounterProgram.jsx";
 
 function App(){
 
      return(
-          <ColorPicker/>
+          <CounterProgram/>
      )
 }
 

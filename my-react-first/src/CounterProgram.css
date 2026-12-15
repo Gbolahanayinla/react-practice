@@ -1,0 +1,49 @@
+.count-container{
+  text-align: center;
+  font-family: sans-serif, Arial;
+}
+
+.count-display{
+  font-size: 10em;
+  margin-top: 0;
+  margin-bottom: 50px;
+}
+
+.counter-button1{
+ width: 150px;
+ height: 50px;
+ font-size: 1.5rem;
+ font-weight: bold;
+ border: none;
+ border-radius: 10px;
+ cursor: pointer;
+ margin: 0px 5px;
+ background-color: red;
+ color: white;
+}
+
+.counter-button2{
+ width: 150px;
+ height: 50px;
+ font-size: 1.5rem;
+ font-weight: bold;
+ border: none;
+ border-radius: 10px;
+ cursor: pointer;
+ margin: 0px 5px;
+ background-color: black;
+ color: white;
+}
+
+.counter-button3{
+ width: 150px;
+ height: 50px;
+ font-size: 1.5rem;
+ font-weight: bold;
+ border: none;
+ border-radius: 10px;
+ cursor: pointer;
+ margin: 0px 5px;
+ background-color: green;
+ color: white;
+}
