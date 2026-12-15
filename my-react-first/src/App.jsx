@@ -1,9 +1,9 @@
-import MyComponents from "./MyComponents.jsx";
+import ColorPicker from "./ColorPicker.jsx";
 
 function App(){
 
      return(
-          <MyComponents/>
+          <ColorPicker/>
      )
 }
 
