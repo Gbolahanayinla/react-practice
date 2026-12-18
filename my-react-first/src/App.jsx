@@ -1,9 +1,9 @@
-import CounterProgram from "./CounterProgram.jsx";
+import ArrayObject from "./ArrayObject.jsx";
 
 function App(){
 
      return(
-          <CounterProgram/>
+          <ArrayObject/>
      )
 }
 
