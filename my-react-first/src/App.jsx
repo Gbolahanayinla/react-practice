@@ -1,9 +1,9 @@
-import ArrayObject from "./ArrayObject.jsx";
+import ToDoList from "./ToDoList.jsx";
 
 function App(){
 
      return(
-          <ArrayObject/>
+          <ToDoList/>
      )
 }
 
